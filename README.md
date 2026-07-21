@@ -1,8 +1,8 @@
-# 🔥 MediaCrawler - 自媒体平台爬虫 🕷️
+# 🔥 MediaCrawler - Trình thu thập dữ liệu nền tảng tự truyền thông 🕷️
 
 <div align="center">
 
-### 🤝 特别感谢白金赞助商
+### 🤝 Đặc biệt cảm ơn nhà tài trợ Bạch Kim
 
 <a href="https://www.browseract.com/?co-from=mediacrawler&redirect=https://github.com/browser-act/skills/tree/main" target="_blank">
   <img src="docs/static/images/browseract.png" alt="BrowserAct" width="400">
@@ -11,7 +11,7 @@
 <br>
 
 <a href="https://www.browseract.com/?co-from=mediacrawler&redirect=https://github.com/browser-act/skills/tree/main" target="_blank">
-<small>BrowserAct 是面向 AI Agent 的浏览器自动化工具，支持反机器人拦截应对、受阻时人工接管、多任务并行隔离和多账号独立管理，帮助 Agent 更稳定地完成真实网页任务。</small>
+<small>BrowserAct là công cụ tự động hóa trình duyệt dành cho AI Agent, hỗ trợ đối phó với cơ chế chặn bot, cho phép con người tiếp quản khi bị chặn, cô lập song song nhiều tác vụ và quản lý độc lập nhiều tài khoản, giúp Agent hoàn thành các tác vụ web thực tế một cách ổn định hơn.</small>
 </a>
 
 </div>
@@ -29,278 +29,279 @@
 [![GitHub Issues](https://img.shields.io/github/issues/NanmiCoder/MediaCrawler)](https://github.com/NanmiCoder/MediaCrawler/issues)
 [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/NanmiCoder/MediaCrawler)](https://github.com/NanmiCoder/MediaCrawler/pulls)
 [![License](https://img.shields.io/github/license/NanmiCoder/MediaCrawler)](https://github.com/NanmiCoder/MediaCrawler/blob/main/LICENSE)
-[![中文](https://img.shields.io/badge/🇨🇳_中文-当前-blue)](README.md)
+[![Tiếng Việt](https://img.shields.io/badge/🇻🇳_Tiếng_Việt-Hiện_tại-blue)](README.md)
+[![中文](https://img.shields.io/badge/🇨🇳_中文-Available-green)](README_cn.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-Available-green)](README_en.md)
 [![Español](https://img.shields.io/badge/🇪🇸_Español-Available-green)](README_es.md)
 </div>
 
 
 
-> **免责声明：**
+> **Tuyên bố miễn trừ trách nhiệm:**
 > 
-> 大家请以学习为目的使用本仓库⚠️⚠️⚠️⚠️，[爬虫违法违规的案件](https://github.com/HiddenStrawberry/Crawler_Illegal_Cases_In_China)  <br>
+> Vui lòng chỉ sử dụng kho lưu trữ này với mục đích học tập ⚠️⚠️⚠️⚠️, [các vụ án vi phạm pháp luật liên quan đến crawler](https://github.com/HiddenStrawberry/Crawler_Illegal_Cases_In_China)  <br>
 >
->本仓库的所有内容仅供学习和参考之用，禁止用于商业用途。任何人或组织不得将本仓库的内容用于非法用途或侵犯他人合法权益。本仓库所涉及的爬虫技术仅用于学习和研究，不得用于对其他平台进行大规模爬虫或其他非法行为。对于因使用本仓库内容而引起的任何法律责任，本仓库不承担任何责任。使用本仓库的内容即表示您同意本免责声明的所有条款和条件。
+> Toàn bộ nội dung trong kho lưu trữ này chỉ dùng cho mục đích học tập và tham khảo, nghiêm cấm sử dụng cho mục đích thương mại. Không cá nhân hay tổ chức nào được phép sử dụng nội dung của kho lưu trữ này cho mục đích bất hợp pháp hoặc xâm phạm quyền và lợi ích hợp pháp của người khác. Các kỹ thuật crawler được đề cập trong kho lưu trữ này chỉ dùng để học tập và nghiên cứu, không được dùng để thu thập dữ liệu quy mô lớn trên các nền tảng khác hoặc thực hiện các hành vi bất hợp pháp khác. Kho lưu trữ này không chịu bất kỳ trách nhiệm pháp lý nào phát sinh từ việc sử dụng nội dung của nó. Việc sử dụng nội dung trong kho lưu trữ này đồng nghĩa với việc bạn đồng ý với toàn bộ điều khoản và điều kiện của tuyên bố miễn trừ trách nhiệm này.
 >
-> 点击查看更为详细的免责声明。[点击跳转](#disclaimer)
+> Nhấp để xem tuyên bố miễn trừ trách nhiệm chi tiết hơn. [Nhấp để chuyển đến](#disclaimer)
 
 
 
 
-## 📖 项目简介
+## 📖 Giới thiệu dự án
 
-一个功能强大的**多平台自媒体数据采集工具**，支持小红书、抖音、快手、B站、微博、贴吧、知乎等主流平台的公开信息抓取。
+Một **công cụ thu thập dữ liệu tự truyền thông đa nền tảng** mạnh mẽ, hỗ trợ thu thập thông tin công khai từ các nền tảng phổ biến như Xiaohongshu (RED), Douyin, Kuaishou, Bilibili, Weibo, Tieba, Zhihu, v.v.
 
-### 🔧 技术原理
+### 🔧 Nguyên lý kỹ thuật
 
-- **核心技术**：基于 [Playwright](https://playwright.dev/) 浏览器自动化框架登录保存登录态
-- **无需JS逆向**：利用保留登录态的浏览器上下文环境，通过 JS 表达式获取签名参数
-- **优势特点**：无需逆向复杂的加密算法，大幅降低技术门槛
+- **Công nghệ cốt lõi**: Dựa trên framework tự động hóa trình duyệt [Playwright](https://playwright.dev/) để đăng nhập và lưu trạng thái đăng nhập
+- **Không cần dịch ngược JS**: Tận dụng ngữ cảnh trình duyệt đã lưu trạng thái đăng nhập, lấy các tham số chữ ký thông qua biểu thức JS
+- **Ưu điểm nổi bật**: Không cần dịch ngược các thuật toán mã hóa phức tạp, giảm đáng kể rào cản kỹ thuật
 
 
-## ✨ 功能特性
-| 平台   | 关键词搜索 | 指定帖子ID爬取 | 二级评论 | 指定创作者主页 | 登录态缓存 | IP代理池 | 生成评论词云图 |
+## ✨ Tính năng
+| Nền tảng   | Tìm theo từ khóa | Thu thập theo ID bài viết | Bình luận cấp 2 | Trang cá nhân creator | Cache trạng thái đăng nhập | Proxy IP pool | Tạo word cloud bình luận |
 | ------ | ---------- | -------------- | -------- | -------------- | ---------- | -------- | -------------- |
-| 小红书 | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
-| 抖音   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
-| 快手   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
-| B 站   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
-| 微博   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
-| 贴吧   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
-| 知乎   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Xiaohongshu | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Douyin   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Kuaishou   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Bilibili   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Weibo   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Tieba   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
+| Zhihu   | ✅          | ✅              | ✅        | ✅              | ✅          | ✅        | ✅              |
 
 
 
-<strong>MediaCrawlerPro 重磅发布！开源不易，欢迎订阅支持</strong>
+<strong>MediaCrawlerPro chính thức ra mắt! Mã nguồn mở không dễ dàng, hoan nghênh đăng ký ủng hộ</strong>
 
-> 专注于学习成熟项目的架构设计，不仅仅是爬虫技术，Pro 版本的代码设计思路同样值得深入学习！
+> Tập trung vào việc học hỏi thiết kế kiến trúc của các dự án hoàn thiện, không chỉ là kỹ thuật crawler — tư duy thiết kế mã nguồn của phiên bản Pro cũng rất đáng để nghiên cứu sâu!
 
-[MediaCrawlerPro](https://github.com/MediaCrawlerPro) 相较于开源版本的核心优势：
+Ưu điểm cốt lõi của [MediaCrawlerPro](https://github.com/MediaCrawlerPro) so với phiên bản mã nguồn mở:
 
-#### 🎯 核心功能升级
-- ✅ **自媒体内容拆解Agent**（新增功能）
-- ✅ **断点续爬功能**（重点特性）
-- ✅ **多账号 + IP代理池支持**（重点特性）
-- ✅ **去除 Playwright 依赖**，使用更简单
-- ✅ **完整 Linux 环境支持**
+#### 🎯 Nâng cấp tính năng cốt lõi
+- ✅ **Agent phân tích nội dung tự truyền thông** (tính năng mới)
+- ✅ **Tiếp tục crawl từ điểm dừng** (tính năng trọng điểm)
+- ✅ **Hỗ trợ nhiều tài khoản + Proxy IP pool** (tính năng trọng điểm)
+- ✅ **Loại bỏ phụ thuộc Playwright**, sử dụng đơn giản hơn
+- ✅ **Hỗ trợ đầy đủ môi trường Linux**
 
-#### 🏗️ 架构设计优化
-- ✅ **代码重构优化**，更易读易维护（解耦 JS 签名逻辑）
-- ✅ **企业级代码质量**，适合构建大型爬虫项目
-- ✅ **完美架构设计**，高扩展性，源码学习价值更大
+#### 🏗️ Tối ưu thiết kế kiến trúc
+- ✅ **Tái cấu trúc mã nguồn**, dễ đọc và dễ bảo trì hơn (tách rời logic chữ ký JS)
+- ✅ **Chất lượng mã nguồn cấp doanh nghiệp**, phù hợp để xây dựng dự án crawler lớn
+- ✅ **Thiết kế kiến trúc hoàn hảo**, khả năng mở rộng cao, giá trị học tập mã nguồn lớn hơn
 
-#### 🎁 额外功能
-- ✅ **自媒体视频下载器桌面端**（适合学习全栈开发）
-- ✅ **多平台首页信息流推荐**（HomeFeed）
-- ✅ **AI Agent Skill 支持**（[OpenClaw](https://openclaw.ai/) 🦞 / Claude Code / Cursor 一键安装，让 Agent 自动爬取数据）
-- [ ] **基于评论分析AI Agent正在开发中 🚀🚀**
+#### 🎁 Tính năng bổ sung
+- ✅ **Ứng dụng desktop tải video tự truyền thông** (phù hợp để học phát triển full-stack)
+- ✅ **Đề xuất luồng thông tin trang chủ đa nền tảng** (HomeFeed)
+- ✅ **Hỗ trợ AI Agent Skill** ([OpenClaw](https://openclaw.ai/) 🦞 / Claude Code / Cursor cài đặt một nhấp, để Agent tự động crawl dữ liệu)
+- [ ] **AI Agent phân tích bình luận đang được phát triển 🚀🚀**
 
-点击查看：[MediaCrawlerPro 项目主页](https://github.com/MediaCrawlerPro) 更多介绍
+Nhấp để xem: [Trang chủ dự án MediaCrawlerPro](https://github.com/MediaCrawlerPro) để biết thêm chi tiết
 
 
 
-## 🚀 快速开始
+## 🚀 Bắt đầu nhanh
 
-> 💡 **如果这个项目对您有帮助，请给个 ⭐ Star 支持一下！**
+> 💡 **Nếu dự án này hữu ích với bạn, hãy cho một ⭐ Star để ủng hộ nhé!**
 
-## 📋 前置依赖
+## 📋 Yêu cầu tiên quyết
 
-### 🚀 uv 安装（推荐）
+### 🚀 Cài đặt uv (khuyến nghị)
 
-在进行下一步操作之前，请确保电脑上已经安装了 uv：
+Trước khi thực hiện bước tiếp theo, hãy đảm bảo máy tính đã cài đặt uv:
 
-- **安装地址**：[uv 官方安装指南](https://docs.astral.sh/uv/getting-started/installation)
-- **验证安装**：终端输入命令 `uv --version`，如果正常显示版本号，证明已经安装成功
-- **推荐理由**：uv 是目前最强的 Python 包管理工具，速度快、依赖解析准确
+- **Địa chỉ cài đặt**: [Hướng dẫn cài đặt chính thức của uv](https://docs.astral.sh/uv/getting-started/installation)
+- **Kiểm tra cài đặt**: Nhập lệnh `uv --version` trong terminal, nếu hiển thị số phiên bản bình thường tức là đã cài đặt thành công
+- **Lý do khuyến nghị**: uv là công cụ quản lý gói Python mạnh nhất hiện nay, tốc độ nhanh, giải quyết phụ thuộc chính xác
 
-### 🟢 Node.js 安装
+### 🟢 Cài đặt Node.js
 
-项目依赖 Node.js，请前往官网下载安装：
+Dự án phụ thuộc vào Node.js, vui lòng truy cập trang chính thức để tải và cài đặt:
 
-- **下载地址**：https://nodejs.org/en/download/
-- **版本要求**：>= 16.0.0
+- **Địa chỉ tải**: https://nodejs.org/en/download/
+- **Yêu cầu phiên bản**: >= 16.0.0
 
-### 📦 Python 包安装
+### 📦 Cài đặt gói Python
 
 ```shell
-# 进入项目目录
+# Vào thư mục dự án
 cd MediaCrawler
 
-# 使用 uv sync 命令来保证 python 版本和相关依赖包的一致性
+# Dùng lệnh uv sync để đảm bảo tính nhất quán của phiên bản python và các gói phụ thuộc liên quan
 uv sync
 ```
 
-### 🌐 浏览器驱动安装（可选）
+### 🌐 Cài đặt driver trình duyệt (tùy chọn)
 
-> 如果使用默认的 CDP 模式（连接已有 Chrome 浏览器），**无需安装浏览器驱动**。仅在使用标准 Playwright 模式时需要安装。
+> Nếu sử dụng chế độ CDP mặc định (kết nối với trình duyệt Chrome đã có), **không cần cài đặt driver trình duyệt**. Chỉ cần cài đặt khi dùng chế độ Playwright tiêu chuẩn.
 
 ```shell
-# 仅在标准 Playwright 模式下需要安装浏览器驱动
+# Chỉ cần cài đặt driver trình duyệt khi dùng chế độ Playwright tiêu chuẩn
 uv run playwright install
 ```
 
-### 🌍 Chrome 浏览器配置（推荐）
+### 🌍 Cấu hình trình duyệt Chrome (khuyến nghị)
 
-项目默认使用 CDP 模式连接用户已有的 Chrome 浏览器，可以复用浏览器已有的登录状态、Cookie、扩展等，**大幅降低平台风控检测风险**。
+Dự án mặc định sử dụng chế độ CDP để kết nối với trình duyệt Chrome sẵn có của người dùng, có thể tái sử dụng trạng thái đăng nhập, Cookie, extension... đã có sẵn của trình duyệt, **giảm đáng kể rủi ro bị phát hiện bởi cơ chế kiểm soát của nền tảng**.
 
-使用前需要：
+Trước khi sử dụng cần:
 
-1. **安装最新版 Chrome 浏览器**（版本 >= 144），[下载地址](https://www.google.com/chrome/)
-2. **开启远程调试功能**：在 Chrome 地址栏输入 `chrome://inspect/#remote-debugging`，勾选 **"Allow remote debugging for this browser instance"**
-3. 页面显示 `Server running at: 127.0.0.1:9222` 表示已就绪
+1. **Cài đặt trình duyệt Chrome phiên bản mới nhất** (phiên bản >= 144), [địa chỉ tải](https://www.google.com/chrome/)
+2. **Bật tính năng debug từ xa**: Nhập `chrome://inspect/#remote-debugging` vào thanh địa chỉ Chrome, tích chọn **"Allow remote debugging for this browser instance"**
+3. Trang hiển thị `Server running at: 127.0.0.1:9222` tức là đã sẵn sàng
 
-> 💡 **提示**：运行爬虫后，Chrome 浏览器会弹出确认对话框，点击"接受"即可。程序会等待用户确认，60秒内操作完成即可。
+> 💡 **Gợi ý**: Sau khi chạy crawler, trình duyệt Chrome sẽ bật hộp thoại xác nhận, nhấp "Chấp nhận" là được. Chương trình sẽ đợi người dùng xác nhận, chỉ cần thao tác trong vòng 60 giây.
 >
-> 如果不想使用 CDP 模式，可以在 `config/base_config.py` 中设置 `ENABLE_CDP_MODE = False` 切换为标准 Playwright 模式。
+> Nếu không muốn dùng chế độ CDP, bạn có thể đặt `ENABLE_CDP_MODE = False` trong `config/base_config.py` để chuyển sang chế độ Playwright tiêu chuẩn.
 
-## 🚀 运行爬虫程序
+## 🚀 Chạy chương trình crawler
 
 ```shell
-# 在 config/base_config.py 查看配置项目功能，写的有中文注释
+# Xem các mục cấu hình tính năng trong config/base_config.py, có ghi chú bằng tiếng Trung
 
-# 从配置文件中读取关键词搜索相关的帖子并爬取帖子信息与评论
+# Đọc từ khóa từ file cấu hình để tìm kiếm các bài viết liên quan và thu thập thông tin bài viết cùng bình luận
 uv run main.py --platform xhs --lt qrcode --type search
 
-# 从配置文件中读取指定的帖子ID列表获取指定帖子的信息与评论信息
+# Đọc danh sách ID bài viết chỉ định từ file cấu hình để lấy thông tin bài viết và bình luận của bài viết chỉ định
 uv run main.py --platform xhs --lt qrcode --type detail
 
-# 打开对应APP扫二维码登录
+# Mở APP tương ứng quét mã QR để đăng nhập
 
-# 其他平台爬虫使用示例，执行下面的命令查看
+# Xem ví dụ sử dụng crawler cho các nền tảng khác, chạy lệnh dưới đây
 uv run main.py --help
 ```
 
 <details>
-<summary>🖥️ <strong>WebUI 可视化操作界面</strong></summary>
+<summary>🖥️ <strong>Giao diện thao tác trực quan WebUI</strong></summary>
 
-MediaCrawler 提供了基于 Web 的可视化操作界面，无需命令行也能轻松使用爬虫功能。
+MediaCrawler cung cấp giao diện thao tác trực quan dựa trên Web, không cần dòng lệnh vẫn dễ dàng sử dụng các tính năng crawler.
 
-#### 开发调试（推荐）
+#### Phát triển & gỡ lỗi (khuyến nghị)
 
-开发时需要同时启动后端 API 服务和前端 Vite 开发服务器：
+Khi phát triển cần khởi động đồng thời dịch vụ API backend và server phát triển Vite frontend:
 
 ```shell
-# 终端 1：启动 API 服务器（默认端口 8080）
+# Terminal 1: Khởi động API server (cổng mặc định 8080)
 uv run uvicorn api.main:app --port 8080 --reload
 
-# 终端 2：启动前端开发服务器
+# Terminal 2: Khởi động server phát triển frontend
 cd webui
 npm install
-npm run dev        # 默认在 5173 端口启动，并代理 /api 到 8080
+npm run dev        # Mặc định khởi động ở cổng 5173, proxy /api sang 8080
 ```
 
-启动成功后，访问 `http://localhost:5173/` 即可打开 WebUI 界面。
+Sau khi khởi động thành công, truy cập `http://localhost:5173/` để mở giao diện WebUI.
 
-> 首次打开会进行环境检测（调用 `/api/env/check`），请确保后端服务已启动。如果检测失败，可点击「跳过检测」临时跳过。
+> Lần mở đầu tiên sẽ tiến hành kiểm tra môi trường (gọi `/api/env/check`), hãy đảm bảo dịch vụ backend đã khởi động. Nếu kiểm tra thất bại, có thể nhấp «Bỏ qua kiểm tra» để tạm thời bỏ qua.
 
-#### 构建生产资源
+#### Build tài nguyên production
 
-如果希望通过 API 服务器直接提供 WebUI 静态资源，需要先构建前端：
+Nếu muốn phục vụ tài nguyên tĩnh WebUI trực tiếp qua API server, cần build frontend trước:
 
 ```shell
 cd webui
 npm install
-npm run build      # 产物输出到 api/webui/
+npm run build      # Sản phẩm xuất ra api/webui/
 ```
 
-构建完成后，只需启动 API 服务器：
+Sau khi build xong, chỉ cần khởi động API server:
 
 ```shell
 uv run uvicorn api.main:app --port 8080 --reload
 ```
 
-然后访问 `http://localhost:8080` 即可。
+Sau đó truy cập `http://localhost:8080` là được.
 
-#### WebUI 功能特性
+#### Tính năng của WebUI
 
-- 可视化配置爬虫参数（平台、登录方式、爬取类型等）
-- 实时查看爬虫运行状态和日志
-- 数据预览和导出
+- Cấu hình trực quan các tham số crawler (nền tảng, phương thức đăng nhập, loại thu thập, v.v.)
+- Xem trạng thái chạy và log của crawler theo thời gian thực
+- Xem trước và xuất dữ liệu
 
-#### 界面预览
+#### Xem trước giao diện
 
-<img src="docs/static/images/img_8.png" alt="WebUI 界面预览">
+<img src="docs/static/images/img_8.png" alt="Xem trước giao diện WebUI">
 
 </details>
 
 <details>
-<summary>🔗 <strong>使用 Python 原生 venv 管理环境（不推荐）</strong></summary>
+<summary>🔗 <strong>Quản lý môi trường bằng venv gốc của Python (không khuyến nghị)</strong></summary>
 
-#### 创建并激活 Python 虚拟环境
+#### Tạo và kích hoạt môi trường ảo Python
 
-> 如果是爬取抖音和知乎，需要提前安装 nodejs 环境，版本大于等于：`16` 即可
+> Nếu crawl Douyin và Zhihu, cần cài đặt sẵn môi trường nodejs, phiên bản lớn hơn hoặc bằng `16` là được
 
 ```shell
-# 进入项目根目录
+# Vào thư mục gốc của dự án
 cd MediaCrawler
 
-# 创建虚拟环境
-# 我的 python 版本是：3.11 requirements.txt 中的库是基于这个版本的
-# 如果是其他 python 版本，可能 requirements.txt 中的库不兼容，需自行解决
+# Tạo môi trường ảo
+# Phiên bản python của tôi là: 3.11, các thư viện trong requirements.txt dựa trên phiên bản này
+# Nếu là phiên bản python khác, có thể các thư viện trong requirements.txt không tương thích, cần tự giải quyết
 python -m venv venv
 
-# macOS & Linux 激活虚拟环境
+# Kích hoạt môi trường ảo trên macOS & Linux
 source venv/bin/activate
 
-# Windows 激活虚拟环境
+# Kích hoạt môi trường ảo trên Windows
 venv\Scripts\activate
 ```
 
-#### 安装依赖库
+#### Cài đặt thư viện phụ thuộc
 
 ```shell
 pip install -r requirements.txt
 ```
 
-#### 安装 playwright 浏览器驱动
+#### Cài đặt driver trình duyệt playwright
 
 ```shell
 playwright install
 ```
 
-#### 运行爬虫程序（原生环境）
+#### Chạy chương trình crawler (môi trường gốc)
 
 ```shell
-# 项目默认是没有开启评论爬取模式，如需评论请在 config/base_config.py 中的 ENABLE_GET_COMMENTS 变量修改
-# 一些其他支持项，也可以在 config/base_config.py 查看功能，写的有中文注释
+# Dự án mặc định không bật chế độ crawl bình luận, nếu cần bình luận hãy sửa biến ENABLE_GET_COMMENTS trong config/base_config.py
+# Một số mục hỗ trợ khác cũng có thể xem tính năng trong config/base_config.py, có ghi chú bằng tiếng Trung
 
-# 从配置文件中读取关键词搜索相关的帖子并爬取帖子信息与评论
+# Đọc từ khóa từ file cấu hình để tìm kiếm các bài viết liên quan và thu thập thông tin bài viết cùng bình luận
 python main.py --platform xhs --lt qrcode --type search
 
-# 从配置文件中读取指定的帖子ID列表获取指定帖子的信息与评论信息
+# Đọc danh sách ID bài viết chỉ định từ file cấu hình để lấy thông tin bài viết và bình luận của bài viết chỉ định
 python main.py --platform xhs --lt qrcode --type detail
 
-# 打开对应APP扫二维码登录
+# Mở APP tương ứng quét mã QR để đăng nhập
 
-# 其他平台爬虫使用示例，执行下面的命令查看
+# Xem ví dụ sử dụng crawler cho các nền tảng khác, chạy lệnh dưới đây
 python main.py --help
 ```
 
 </details>
 
 
-## 💾 数据保存
+## 💾 Lưu trữ dữ liệu
 
-MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel、SQLite 和 MySQL 数据库。
+MediaCrawler hỗ trợ nhiều phương thức lưu trữ dữ liệu, bao gồm CSV, JSON, JSONL, Excel, SQLite và cơ sở dữ liệu MySQL.
 
-📖 **详细使用说明请查看：[数据存储指南](docs/data_storage_guide.md)**
-
-
-[🚀 MediaCrawlerPro 重磅发布 🚀！更多的功能，更好的架构设计！开源不易，欢迎订阅支持！](https://github.com/MediaCrawlerPro)
+📖 **Xem hướng dẫn sử dụng chi tiết tại: [Hướng dẫn lưu trữ dữ liệu](docs/data_storage_guide.md)**
 
 
-## 💬 交流群组
-- **微信交流群**：[点击加入](https://nanmicoder.github.io/MediaCrawler/%E5%BE%AE%E4%BF%A1%E4%BA%A4%E6%B5%81%E7%BE%A4.html)
-- **B站账号**：[关注我](https://space.bilibili.com/434377496)，分享AI与爬虫技术知识
+[🚀 MediaCrawlerPro chính thức ra mắt 🚀! Nhiều tính năng hơn, thiết kế kiến trúc tốt hơn! Mã nguồn mở không dễ dàng, hoan nghênh đăng ký ủng hộ!](https://github.com/MediaCrawlerPro)
 
 
-## 💰 赞助商展示
+## 💬 Nhóm trao đổi
+- **Nhóm trao đổi WeChat**: [Nhấp để tham gia](https://nanmicoder.github.io/MediaCrawler/%E5%BE%AE%E4%BF%A1%E4%BA%A4%E6%B5%81%E7%BE%A4.html)
+- **Tài khoản Bilibili**: [Theo dõi tôi](https://space.bilibili.com/434377496), chia sẻ kiến thức về AI và kỹ thuật crawler
+
+
+## 💰 Giới thiệu nhà tài trợ
 
 <table>
   <thead>
     <tr>
-      <th width="220">赞助商</th>
-      <th align="left">介绍</th>
+      <th width="220">Nhà tài trợ</th>
+      <th align="left">Giới thiệu</th>
     </tr>
   </thead>
   <tbody>
@@ -309,7 +310,7 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
         <a href="https://tikhub.io/?utm_source=github.com/NanmiCoder/MediaCrawler&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad"><img src="docs/static/images/tikhub_banner_zh.png" width="180" alt="TikHub"></a>
       </td>
       <td valign="middle">
-        <a href="https://tikhub.io/?utm_source=github.com/NanmiCoder/MediaCrawler&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad">TikHub.io</a> 提供 900+ 高稳定性数据接口，覆盖 TK、DY、XHS、Y2B、Ins、X 等 14+ 海内外主流平台，支持用户、内容、商品、评论等多维度公开数据 API，并配套 4000 万+ 已清洗结构化数据集，使用邀请码 <code>cfzyejV9</code> <a href="https://tikhub.io/?utm_source=github.com/NanmiCoder/MediaCrawler&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad">注册并充值</a>，即可额外获得 $2 赠送额度。
+        <a href="https://tikhub.io/?utm_source=github.com/NanmiCoder/MediaCrawler&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad">TikHub.io</a> cung cấp 900+ API dữ liệu ổn định cao, bao phủ 14+ nền tảng lớn trong và ngoài nước như TK, DY, XHS, Y2B, Ins, X, hỗ trợ API dữ liệu công khai đa chiều về người dùng, nội dung, sản phẩm, bình luận, v.v., kèm theo bộ dữ liệu có cấu trúc đã làm sạch hơn 40 triệu bản ghi. Dùng mã mời <code>cfzyejV9</code> để <a href="https://tikhub.io/?utm_source=github.com/NanmiCoder/MediaCrawler&utm_medium=marketing_social&utm_campaign=retargeting&utm_content=carousel_ad">đăng ký và nạp tiền</a>, bạn sẽ nhận thêm $2 tín dụng tặng.
       </td>
     </tr>
     <tr>
@@ -317,7 +318,7 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
         <a href="https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=mei%27da%27c%27rmeidacrawler"><img width="160" alt="Atlas Cloud" src="docs/static/images/atlas_cloud_logo_black.png#gh-light-mode-only"><img width="160" alt="Atlas Cloud" src="docs/static/images/atlas_cloud_logo_white.png#gh-dark-mode-only"></a>
       </td>
       <td valign="middle">
-        <a href="https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=mei%27da%27c%27rmeidacrawler">Atlas Cloud</a> 是一个全模态 AI 推理平台，让开发者通过统一的 AI API 访问视频生成、图像生成和 LLM API，无需分别维护多个厂商集成，即可调用 300+ 精选模型。Atlas Cloud 最新推出 <a href="https://www.atlascloud.ai/console/coding-plan">coding plan 优惠</a>，为开发者提供更具性价比的 API 访问预算。
+        <a href="https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=mei%27da%27c%27rmeidacrawler">Atlas Cloud</a> là nền tảng suy luận AI toàn phương thức (all-modal), cho phép nhà phát triển truy cập API tạo video, tạo hình ảnh và LLM thông qua một API AI thống nhất, không cần duy trì riêng nhiều tích hợp nhà cung cấp, có thể gọi 300+ mô hình được tuyển chọn. Atlas Cloud mới ra mắt <a href="https://www.atlascloud.ai/console/coding-plan">ưu đãi coding plan</a>, mang lại ngân sách truy cập API tiết kiệm hơn cho nhà phát triển.
       </td>
     </tr>
     <tr>
@@ -325,7 +326,7 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
         <a href="https://bloome.im/app?ref=NanmiCoder&utm_medium=github&utm_source=NanmiCoder-MediaCrawler-ivor-202607"><img src="docs/static/images/bloome_logo.png" width="180" alt="Bloome"></a>
       </td>
       <td valign="middle">
-        <a href="https://bloome.im/app?ref=NanmiCoder&utm_medium=github&utm_source=NanmiCoder-MediaCrawler-ivor-202607">Bloome</a> 是一个 AI Agent IM 平台——让多个 AI agent（Claude、ChatGPT、DeepSeek 等）和你在同一个对话里像团队成员一样协作，自动分工、互相校对，直接生成表格、文档与可视化看板。零配置、云端运行，网页和手机都能用，还能把配好的 agent 一键分享给团队。👉 <a href="https://bloome.im/app?ref=NanmiCoder&utm_medium=github&utm_source=NanmiCoder-MediaCrawler-ivor-202607">试试 Bloome</a>
+        <a href="https://bloome.im/app?ref=NanmiCoder&utm_medium=github&utm_source=NanmiCoder-MediaCrawler-ivor-202607">Bloome</a> là nền tảng IM cho AI Agent — cho phép nhiều AI agent (Claude, ChatGPT, DeepSeek, v.v.) cùng bạn cộng tác trong một cuộc hội thoại như thành viên trong nhóm, tự động phân công, kiểm tra chéo lẫn nhau, trực tiếp tạo ra bảng tính, tài liệu và bảng điều khiển trực quan. Không cần cấu hình, chạy trên đám mây, dùng được cả trên web lẫn điện thoại, còn có thể chia sẻ agent đã cấu hình cho cả nhóm chỉ với một nhấp. 👉 <a href="https://bloome.im/app?ref=NanmiCoder&utm_medium=github&utm_source=NanmiCoder-MediaCrawler-ivor-202607">Thử Bloome</a>
       </td>
     </tr>
     <tr>
@@ -333,7 +334,7 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
         <a href="https://go.nodemaven.com/MediaCrawler"><img src="docs/static/images/nodemaven_logo.svg" width="180" alt="NodeMaven"></a>
       </td>
       <td valign="middle">
-        <a href="https://go.nodemaven.com/MediaCrawler">NodeMaven</a> 提供稳定可靠的高质量代理服务，适用于自动化、网页抓取、SEO 研究和社交媒体管理。服务支持 99.9% 可用性、最长 7 天的粘性会话、IP 质量筛选（所有代理的欺诈评分均低于 97%）、无需 KYC，以及最高 10% 的流量返现。MediaCrawler 用户使用优惠码 <code>CRAWLER35</code> 可享移动和住宅代理 35% 折扣，使用 <code>CRAWLER40</code> 可享 ISP（静态）代理 40% 折扣。👉 <a href="https://go.nodemaven.com/MediaCrawler">访问 NodeMaven</a>
+        <a href="https://go.nodemaven.com/MediaCrawler">NodeMaven</a> cung cấp dịch vụ proxy chất lượng cao ổn định và đáng tin cậy, phù hợp cho tự động hóa, thu thập dữ liệu web, nghiên cứu SEO và quản lý mạng xã hội. Dịch vụ hỗ trợ độ khả dụng 99.9%, phiên sticky tối đa 7 ngày, sàng lọc chất lượng IP (điểm gian lận của tất cả proxy đều dưới 97%), không cần KYC, và hoàn tối đa 10% lưu lượng. Người dùng MediaCrawler dùng mã ưu đãi <code>CRAWLER35</code> được giảm 35% cho proxy di động và dân cư (residential), dùng <code>CRAWLER40</code> được giảm 40% cho proxy ISP (tĩnh). 👉 <a href="https://go.nodemaven.com/MediaCrawler">Truy cập NodeMaven</a>
       </td>
     </tr>
   </tbody>
@@ -341,28 +342,28 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
 
 ---
 
-## 🤝 成为赞助者
+## 🤝 Trở thành nhà tài trợ
 
-成为赞助者，可以将您的产品展示在这里，每天获得大量曝光！
+Trở thành nhà tài trợ, sản phẩm của bạn sẽ được hiển thị tại đây, mỗi ngày nhận được lượng hiển thị lớn!
 
-**联系方式**：
-- 微信：`relakkes`
-- 邮箱：`relakkes@gmail.com`
+**Thông tin liên hệ**:
+- WeChat: `relakkes`
+- Email: `relakkes@gmail.com`
 ---
 
-## ☕ 请作者喝杯咖啡
+## ☕ Mời tác giả một ly cà phê
 
-如果这个项目对您有帮助，欢迎打赏支持，您的每一份支持都是我持续更新的动力 ❤️
+Nếu dự án này hữu ích với bạn, hoan nghênh ủng hộ tác giả, mỗi sự ủng hộ của bạn đều là động lực để tôi tiếp tục cập nhật ❤️
 
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="docs/static/images/wechat_pay.jpeg" width="250" alt="微信赞赏"><br>
-<b>微信赞赏</b>
+<img src="docs/static/images/wechat_pay.jpeg" width="250" alt="WeChat"><br>
+<b>WeChat</b>
 </td>
 <td align="center" width="33%">
-<img src="docs/static/images/zfb_pay.png" width="250" alt="支付宝"><br>
-<b>支付宝</b>
+<img src="docs/static/images/zfb_pay.png" width="250" alt="Alipay"><br>
+<b>Alipay</b>
 </td>
 <td align="center" width="33%">
 <a href="https://buymeacoffee.com/relakkes" target="_blank">
@@ -375,45 +376,45 @@ MediaCrawler 支持多种数据存储方式，包括 CSV、JSON、JSONL、Excel�
 
 ---
 
-## 📚 其他
-- **常见问题**：[MediaCrawler 完整文档](https://nanmicoder.github.io/MediaCrawler/)
-- **爬虫入门教程**：[CrawlerTutorial 免费教程](https://github.com/NanmiCoder/CrawlerTutorial)
-- **新闻爬虫开源项目**：[NewsCrawlerCollection](https://github.com/NanmiCoder/NewsCrawlerCollection)
+## 📚 Khác
+- **Câu hỏi thường gặp**: [Tài liệu đầy đủ MediaCrawler](https://nanmicoder.github.io/MediaCrawler/)
+- **Hướng dẫn nhập môn crawler**: [Hướng dẫn miễn phí CrawlerTutorial](https://github.com/NanmiCoder/CrawlerTutorial)
+- **Dự án mã nguồn mở crawler tin tức**: [NewsCrawlerCollection](https://github.com/NanmiCoder/NewsCrawlerCollection)
 
 
-## ⭐ Star 趋势图
+## ⭐ Biểu đồ xu hướng Star
 
-如果这个项目对您有帮助，请给个 ⭐ Star 支持一下，让更多的人看到 MediaCrawler！
+Nếu dự án này hữu ích với bạn, hãy cho một ⭐ Star để ủng hộ, giúp nhiều người biết đến MediaCrawler hơn!
 
 [![Star History Chart](https://api.star-history.com/svg?repos=NanmiCoder/MediaCrawler&type=Date)](https://star-history.com/#NanmiCoder/MediaCrawler&Date)
 
 
-## 📚 参考
+## 📚 Tham khảo
 
-- **小红书签名仓库**：[Cloxl 的 xhs 签名仓库](https://github.com/Cloxl/xhshow)
-- **小红书客户端**：[ReaJason 的 xhs 仓库](https://github.com/ReaJason/xhs)
-- **短信转发**：[SmsForwarder 参考仓库](https://github.com/pppscn/SmsForwarder)
-- **内网穿透工具**：[ngrok 官方文档](https://ngrok.com/docs/)
+- **Kho chữ ký Xiaohongshu**: [Kho chữ ký xhs của Cloxl](https://github.com/Cloxl/xhshow)
+- **Client Xiaohongshu**: [Kho xhs của ReaJason](https://github.com/ReaJason/xhs)
+- **Chuyển tiếp SMS**: [Kho tham khảo SmsForwarder](https://github.com/pppscn/SmsForwarder)
+- **Công cụ NAT traversal (internal penetration)**: [Tài liệu chính thức ngrok](https://ngrok.com/docs/)
 
 
-# 免责声明
+# Tuyên bố miễn trừ trách nhiệm
 <div id="disclaimer"> 
 
-## 1. 项目目的与性质
-本项目（以下简称“本项目”）是作为一个技术研究与学习工具而创建的，旨在探索和学习网络数据采集技术。本项目专注于自媒体平台的数据爬取技术研究，旨在提供给学习者和研究者作为技术交流之用。
+## 1. Mục đích và bản chất của dự án
+Dự án này (sau đây gọi là "dự án") được tạo ra như một công cụ nghiên cứu và học tập kỹ thuật, nhằm khám phá và học tập kỹ thuật thu thập dữ liệu mạng. Dự án tập trung vào việc nghiên cứu kỹ thuật crawl dữ liệu trên các nền tảng tự truyền thông, nhằm cung cấp cho người học và nhà nghiên cứu như một công cụ trao đổi kỹ thuật.
 
-## 2. 法律合规性声明
-本项目开发者（以下简称“开发者”）郑重提醒用户在下载、安装和使用本项目时，严格遵守中华人民共和国相关法律法规，包括但不限于《中华人民共和国网络安全法》、《中华人民共和国反间谍法》等所有适用的国家法律和政策。用户应自行承担一切因使用本项目而可能引起的法律责任。
+## 2. Tuyên bố tuân thủ pháp luật
+Nhà phát triển dự án (sau đây gọi là "nhà phát triển") trân trọng nhắc nhở người dùng khi tải xuống, cài đặt và sử dụng dự án này phải tuân thủ nghiêm ngặt các luật và quy định liên quan của nước Cộng hòa Nhân dân Trung Hoa, bao gồm nhưng không giới hạn ở "Luật An ninh mạng của nước Cộng hòa Nhân dân Trung Hoa", "Luật Phản gián của nước Cộng hòa Nhân dân Trung Hoa" và tất cả các luật, chính sách quốc gia áp dụng khác. Người dùng phải tự chịu mọi trách nhiệm pháp lý có thể phát sinh từ việc sử dụng dự án này.
 
-## 3. 使用目的限制
-本项目严禁用于任何非法目的或非学习、非研究的商业行为。本项目不得用于任何形式的非法侵入他人计算机系统，不得用于任何侵犯他人知识产权或其他合法权益的行为。用户应保证其使用本项目的目的纯属个人学习和技术研究，不得用于任何形式的非法活动。
+## 3. Giới hạn mục đích sử dụng
+Dự án này nghiêm cấm sử dụng cho bất kỳ mục đích bất hợp pháp nào hoặc các hành vi thương mại phi học tập, phi nghiên cứu. Dự án không được dùng cho bất kỳ hình thức xâm nhập bất hợp pháp nào vào hệ thống máy tính của người khác, không được dùng cho bất kỳ hành vi nào xâm phạm quyền sở hữu trí tuệ hoặc các quyền và lợi ích hợp pháp khác của người khác. Người dùng phải đảm bảo rằng mục đích sử dụng dự án này thuần túy là học tập cá nhân và nghiên cứu kỹ thuật, không được dùng cho bất kỳ hình thức hoạt động bất hợp pháp nào.
 
-## 4. 免责声明
-开发者已尽最大努力确保本项目的正当性及安全性，但不对用户使用本项目可能引起的任何形式的直接或间接损失承担责任。包括但不限于由于使用本项目而导致的任何数据丢失、设备损坏、法律诉讼等。
+## 4. Tuyên bố miễn trừ trách nhiệm
+Nhà phát triển đã nỗ lực hết sức để đảm bảo tính chính đáng và an toàn của dự án, nhưng không chịu trách nhiệm về bất kỳ tổn thất trực tiếp hoặc gián tiếp dưới bất kỳ hình thức nào có thể phát sinh từ việc người dùng sử dụng dự án này. Bao gồm nhưng không giới hạn ở bất kỳ mất mát dữ liệu, hư hỏng thiết bị, kiện tụng pháp lý nào, v.v. do sử dụng dự án này gây ra.
 
-## 5. 知识产权声明
-本项目的知识产权归开发者所有。本项目受到著作权法和国际著作权条约以及其他知识产权法律和条约的保护。用户在遵守本声明及相关法律法规的前提下，可以下载和使用本项目。
+## 5. Tuyên bố về quyền sở hữu trí tuệ
+Quyền sở hữu trí tuệ của dự án này thuộc về nhà phát triển. Dự án này được bảo vệ bởi luật bản quyền và các điều ước bản quyền quốc tế cũng như các luật và điều ước về sở hữu trí tuệ khác. Người dùng có thể tải xuống và sử dụng dự án này với điều kiện tuân thủ tuyên bố này và các luật, quy định liên quan.
 
-## 6. 最终解释权
-关于本项目的最终解释权归开发者所有。开发者保留随时更改或更新本免责声明的权利，恕不另行通知。
+## 6. Quyền giải thích cuối cùng
+Quyền giải thích cuối cùng về dự án này thuộc về nhà phát triển. Nhà phát triển bảo lưu quyền thay đổi hoặc cập nhật tuyên bố miễn trừ trách nhiệm này bất cứ lúc nào mà không cần thông báo trước.
 </div>
