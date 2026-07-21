@@ -133,6 +133,15 @@ class BilibiliCrawler(AbstractCrawler):
                 pass
             utils.logger.info("[BilibiliCrawler.start] Bilibili Crawler finished ...")
 
+    def _get_search_order(self) -> SearchOrderType:
+        """Đọc kiểu sắp xếp search từ config (BILI_SEARCH_ORDER), fallback DEFAULT.
+        Giá trị hợp lệ: default | click | pubdate | dm | stow"""
+        order_value = getattr(config, "BILI_SEARCH_ORDER", "")
+        for member in SearchOrderType:
+            if member.value == order_value:
+                return member
+        return SearchOrderType.DEFAULT
+
     async def search(self):
         """
         search bilibili video
@@ -206,7 +215,7 @@ class BilibiliCrawler(AbstractCrawler):
                     keyword=keyword,
                     page=page,
                     page_size=bili_limit_count,
-                    order=SearchOrderType.DEFAULT,
+                    order=self._get_search_order(),
                     pubtime_begin_s=0,  # Publish date start timestamp
                     pubtime_end_s=0,  # Publish date end timestamp
                 )
@@ -281,7 +290,7 @@ class BilibiliCrawler(AbstractCrawler):
                             keyword=keyword,
                             page=page,
                             page_size=bili_limit_count,
-                            order=SearchOrderType.DEFAULT,
+                            order=self._get_search_order(),
                             pubtime_begin_s=pubtime_begin_s,
                             pubtime_end_s=pubtime_end_s,
                         )

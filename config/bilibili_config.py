@@ -65,3 +65,6 @@ CRAWLER_MAX_CONTACTS_COUNT_SINGLENOTES = 100
 
 # Maximum number of crawled dynamics for a single video/post
 CRAWLER_MAX_DYNAMICS_COUNT_SINGLENOTES = 50
+
+# Kiểu sắp xếp khi search: "" (tổng hợp) | click (nhiều view) | pubdate (mới nhất) | dm (nhiều danmaku) | stow (nhiều bookmark)
+BILI_SEARCH_ORDER = "click"
